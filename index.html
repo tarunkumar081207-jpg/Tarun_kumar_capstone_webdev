@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Foodie - Discover delicious food, explore restaurants and order your favourite meals.">
+    <title>Foodie | Delicious Food Delivered</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Skip Navigation -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container nav-container">
+
+            <a href="#home" class="logo">Foodie<span>.</span></a>
+
+            <nav class="navigation" aria-label="Main navigation">
+                <a href="#categories">Categories</a>
+                <a href="#restaurants">Restaurants</a>
+                <a href="#offers">Offers</a>
+                <a href="#testimonials">Testimonials</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="nav-buttons">
+                <a href="#contact" class="btn btn-outline">Login</a>
+                <a href="#contact" class="btn btn-primary">Sign Up</a>
+            </div>
+
+        </div>
+    </header>
+
+    <main id="main-content">
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="container hero-container">
+
+                <div class="hero-content">
+                    <span class="hero-tag">Fresh Food, Happy Life!</span>
+
+                    <h1>Delicious Food,<br>
+                        Delivered to You</h1>
+
+                    <p>
+                        Order from your favourite restaurants and get
+                        your meals delivered fast, fresh, and hot.
+                        Discover the best food in your city with Foodie!
+                    </p>
+
+                    <a href="#restaurants" class="btn btn-primary hero-btn">
+                        Order Now
+                    </a>
+                </div>
+
+                <div class="hero-image">
+                    <img
+                        src="images/hero-food.jpeg"
+                        alt="Fresh and delicious food served in bowls">
+                </div>
+
+            </div>
+
+            <!-- Food Search Form -->
+            <div class="container search-container">
+                <form class="search-form" action="#restaurants" method="get">
+
+                    <div class="form-group">
+                        <label for="location">Your Location</label>
+                        <input type="text" id="location"
+                            name="location"
+                            placeholder="Enter your location">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="food-category">Food Category</label>
+                        <select id="food-category" name="category">
+                            <option value="">All Categories</option>
+                            <option>Pizza</option>
+                            <option>Burgers</option>
+                            <option>Sushi</option>
+                            <option>Indian</option>
+                            <option>Chinese</option>
+                            <option>Desserts</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">
+                        Search
+                    </button>
+
+                </form>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section class="categories section-padding" id="categories">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-tag">Explore Food</span>
+                    <h2>Browse By Category</h2>
+                    <p>Choose your favourite food category.</p>
+                </div>
+
+                <div class="category-grid">
+
+                    <article class="category-card">
+                        <div class="category-icon">🍕</div>
+                        <h3>Pizza</h3>
+                    </article>
+
+                    <article class="category-card">
+                        <div class="category-icon">🍔</div>
+                        <h3>Burgers</h3>
+                    </article>
+
+                    <article class="category-card">
+                        <div class="category-icon">🍣</div>
+                        <h3>Sushi</h3>
+                    </article>
+
+                    <article class="category-card">
+                        <div class="category-icon">🍛</div>
+                        <h3>Indian</h3>
+                    </article>
+
+                    <article class="category-card">
+                        <div class="category-icon">🥡</div>
+                        <h3>Chinese</h3>
+                    </article>
+
+                    <article class="category-card">
+                        <div class="category-icon">🍰</div>
+                        <h3>Desserts</h3>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Restaurants -->
+        <section class="restaurants section-padding" id="restaurants">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-tag">Top Choices</span>
+                    <h2>Featured Restaurants</h2>
+                    <p>Discover popular restaurants near you.</p>
+                </div>
+
+                <div class="restaurant-grid">
+
+                    <article class="restaurant-card">
+                        <img
+                            src="images/pizza.jpeg"
+                            alt="Freshly baked cheese pizza">
+
+                        <div class="restaurant-info">
+                            <h3>Pizza Palace</h3>
+                            <p>Italian, Pizza</p>
+                            <div class="restaurant-meta">
+                                <span class="rating">★ 4.8</span>
+                                <span>25-30 min</span>
+                            </div>
+                            <a href="#contact" class="card-link">Order Now →</a>
+                        </div>
+                    </article>
+
+                    <article class="restaurant-card">
+                        <img
+                            src="images/burger.jpeg"
+                            alt="Delicious grilled burger">
+
+                        <div class="restaurant-info">
+                            <h3>Burger Hub</h3>
+                            <p>Burgers, Fast Food</p>
+                            <div class="restaurant-meta">
+                                <span class="rating">★ 4.6</span>
+                                <span>20-25 min</span>
+                            </div>
+                            <a href="#contact" class="card-link">Order Now →</a>
+                        </div>
+                    </article>
+
+                    <article class="restaurant-card">
+                        <img
+                            src="images/sushi.jpeg"
+                            alt="Fresh sushi rolls">
+
+                        <div class="restaurant-info">
+                            <h3>Sushi World</h3>
+                            <p>Sushi, Japanese</p>
+                            <div class="restaurant-meta">
+                                <span class="rating">★ 4.7</span>
+                                <span>30-35 min</span>
+                            </div>
+                            <a href="#contact" class="card-link">Order Now →</a>
+                        </div>
+                    </article>
+
+                    <article class="restaurant-card">
+                        <img
+                            src="images/hero-food.jpeg"
+                            alt="Traditional Indian food">
+
+                        <div class="restaurant-info">
+                            <h3>Spice Route</h3>
+                            <p>Indian, Curry</p>
+                            <div class="restaurant-meta">
+                                <span class="rating">★ 4.9</span>
+                                <span>25-30 min</span>
+                            </div>
+                            <a href="#contact" class="card-link">Order Now →</a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Promotional Offers -->
+        <section class="offers section-padding" id="offers">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-tag">Special Deals</span>
+                    <h2>Exclusive Promo Offers</h2>
+                    <p>Enjoy delicious food with exciting deals.</p>
+                </div>
+
+                <div class="offer-grid">
+
+                    <article class="offer-card">
+                        <div class="offer-icon">🎉</div>
+                        <div>
+                            <h3>30% OFF</h3>
+                            <p>Get 30% OFF on your first order!</p>
+                        </div>
+                    </article>
+
+                    <article class="offer-card">
+                        <div class="offer-icon">🚚</div>
+                        <div>
+                            <h3>Free Delivery</h3>
+                            <p>Free delivery on orders above ₹499.</p>
+                        </div>
+                    </article>
+
+                    <article class="offer-card">
+                        <div class="offer-icon">🍔</div>
+                        <div>
+                            <h3>Buy 1 Get 1</h3>
+                            <p>Buy one burger and get one free.</p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials section-padding" id="testimonials">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-tag">Customer Reviews</span>
+                    <h2>What Our Customers Say</h2>
+                    <p>Our customers make Foodie special.</p>
+                </div>
+
+                <div class="testimonial-grid">
+
+                    <article class="testimonial-card">
+                        <div class="customer-avatar">S</div>
+                        <div class="stars">★★★★★</div>
+                        <p>
+                            "Foodie makes ordering food so easy and quick!
+                            The delivery is always on time."
+                        </p>
+                        <h3>Sarah M.</h3>
+                    </article>
+
+                    <article class="testimonial-card">
+                        <div class="customer-avatar">J</div>
+                        <div class="stars">★★★★★</div>
+                        <p>
+                            "Great selection of restaurants and amazing
+                            offers. Highly recommended!"
+                        </p>
+                        <h3>James L.</h3>
+                    </article>
+
+                    <article class="testimonial-card">
+                        <div class="customer-avatar">P</div>
+                        <div class="stars">★★★★★</div>
+                        <p>
+                            "The app is super user-friendly and the
+                            customer support is fantastic."
+                        </p>
+                        <h3>Priya S.</h3>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter and Contact Form -->
+        <section class="contact section-padding" id="contact">
+            <div class="container contact-container">
+
+                <div class="contact-content">
+                    <span class="section-tag">Stay Connected</span>
+                    <h2>Stay in the Loop!</h2>
+                    <p>
+                        Sign up for exclusive offers, new arrivals,
+                        and delicious food updates.
+                    </p>
+                </div>
+
+                <form class="contact-form" action="#" method="get">
+
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name"
+                            placeholder="Enter your name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email"
+                            placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="message"
+                            rows="4" placeholder="Write your message"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">
+                        Subscribe Now
+                    </button>
+
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+
+            <div class="footer-about">
+                <a href="#home" class="logo footer-logo">Foodie<span>.</span></a>
+                <p>
+                    Delicious food, amazing restaurants,
+                    and fast delivery. Your food journey starts here!
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#categories">Categories</a></li>
+                    <li><a href="#restaurants">Restaurants</a></li>
+                    <li><a href="#offers">Offers</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="#contact">Contact Us</a></li>
+                    <li><a href="#contact">Help Center</a></li>
+                    <li><a href="#contact">Privacy Policy</a></li>
+                    <li><a href="#contact">Terms of Service</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-social">
+                <h3>Follow Us</h3>
+
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/"
+                       aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M13.5 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.5 1.6-1.5h1.6V3.9c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3V10H7.2v3h2.8v8z"/>
+                        </svg>
+                    </a>
+
+                    <a href="https://www.instagram.com/"
+                       aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="3" y="3" width="18" height="18" rx="5"/>
+                            <circle cx="12" cy="12" r="4"/>
+                            <circle cx="18" cy="6" r="1" fill="currentColor"/>
+                        </svg>
+                    </a>
+
+                    <a href="https://www.youtube.com/"
+                       aria-label="YouTube">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="2" y="5" width="20" height="14" rx="4"/>
+                            <path d="m10 9 5 3-5 3z" fill="currentColor"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Foodie. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
